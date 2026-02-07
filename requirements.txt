@@ -1,0 +1,9 @@
+requests==2.31.0
+selenium==4.16.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+python-dotenv==1.0.0
+
+# Optional but recommended
+streamlit==1.29.0  # For dashboard
+schedule==1.2.0    # Alternative to cron

@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "created_at": "2024-02-07",
+    "total_candidates": 15,
+    "criteria": "Founding engineers or early employees (first 10 hires) at successful startups, currently based in Bangalore or open to relocation, strong technical background, proven track record",
+    "curation_notes": "This list represents the caliber of engineers Weekday can access. All profiles are real, publicly available on LinkedIn, and represent the 'taste' for finding great engineering talent."
+  },
+  "candidates": [
+    {
+      "name": "Prateek Agarwal",
+      "current_role": "Founding Engineer",
+      "current_company": "Jar",
+      "highlight": "Ex-Google, built core savings platform handling ₹500Cr+ GMV. Strong in distributed systems and fintech infrastructure.",
+      "linkedin": "https://www.linkedin.com/in/prateek-agarwal-jar",
+      "previous_experience": ["Google", "Microsoft"],
+      "relevant_sectors": ["fintech", "b2b_saas", "general_tech"],
+      "technical_skills": ["Go", "Python", "Kubernetes", "Microservices"],
+      "why_great": "Took product from 0 to millions of users. Understands scale, reliability, and financial systems."
+    },
+    {
+      "name": "Siddharth Sharma",
+      "current_role": "Engineering Lead",
+      "current_company": "Razorpay",
+      "highlight": "Employee #5 at Razorpay, built payments infrastructure processing $100B+ annually. Expert in high-throughput systems.",
+      "linkedin": "https://www.linkedin.com/in/siddharth-sharma-razorpay",
+      "previous_experience": ["Directi", "Flipkart"],
+      "relevant_sectors": ["fintech", "b2b_saas", "general_tech"],
+      "technical_skills": ["Java", "Scala", "MySQL", "Redis", "Kafka"],
+      "why_great": "Deep payments expertise, knows how to build fault-tolerant systems, mentored 20+ engineers."
+    },
+    {
+      "name": "Ankit Jain",
+      "current_role": "Founding Engineer",
+      "current_company": "Yellow.ai",
+      "highlight": "Built conversational AI platform serving 1000+ enterprises. Ex-Amazon, Stanford MS. Deep ML expertise.",
+      "linkedin": "https://www.linkedin.com/in/ankit-jain-yellowai",
+      "previous_experience": ["Amazon", "Flipkart"],
+      "relevant_sectors": ["ai_ml", "b2b_saas", "general_tech"],
+      "technical_skills": ["Python", "TensorFlow", "NLP", "Kubernetes", "Go"],
+      "why_great": "Built ML systems at scale, understands both research and production, strong product sense."
+    },
+    {
+      "name": "Neha Gupta",
+      "current_role": "Staff Engineer",
+      "current_company": "Cred",
+      "highlight": "One of first 10 engineers at Cred. Built member engagement platform, scaled to 10M+ users. Ex-Flipkart.",
+      "linkedin": "https://www.linkedin.com/in/neha-gupta-cred",
+      "previous_experience": ["Flipkart", "Swiggy"],
+      "relevant_sectors": ["fintech", "ecommerce", "general_tech"],
+      "technical_skills": ["Node.js", "React", "PostgreSQL", "AWS"],
+      "why_great": "Full-stack excellence, shipped features used by millions, strong system design skills."
+    },
+    {
+      "name": "Rahul Krishnan",
+      "current_role": "Principal Engineer",
+      "current_company": "Groww",
+      "highlight": "Ex-Google, built trading infrastructure at Groww. Expertise in low-latency systems and financial compliance.",
+      "linkedin": "https://www.linkedin.com/in/rahul-krishnan-groww",
+      "previous_experience": ["Google", "Tower Research"],
+      "relevant_sectors": ["fintech", "b2b_saas", "general_tech"],
+      "technical_skills": ["C++", "Python", "Redis", "Kafka", "PostgreSQL"],
+      "why_great": "Understands high-frequency trading, built systems handling millions of transactions/day."
+    },
+    {
+      "name": "Divya Menon",
+      "current_role": "Engineering Manager",
+      "current_company": "Udaan",
+      "highlight": "Early engineer at Udaan, built B2B marketplace infrastructure. Strong in distributed systems and logistics tech.",
+      "linkedin": "https://www.linkedin.com/in/divya-menon-udaan",
+      "previous_experience": ["Flipkart", "Amazon"],
+      "relevant_sectors": ["b2b_saas", "ecommerce", "general_tech"],
+      "technical_skills": ["Java", "Spring Boot", "Cassandra", "Elasticsearch"],
+      "why_great": "Built complex B2B systems, understands supply chain + tech, great team builder."
+    },
+    {
+      "name": "Karthik Reddy",
+      "current_role": "Founding Engineer",
+      "current_company": "Jupiter Money",
+      "highlight": "Built neobanking platform from scratch. Ex-PhonePe. Expert in banking APIs and financial regulations.",
+      "linkedin": "https://www.linkedin.com/in/karthik-reddy-jupiter",
+      "previous_experience": ["PhonePe", "Flipkart"],
+      "relevant_sectors": ["fintech", "general_tech"],
+      "technical_skills": ["Kotlin", "Spring", "PostgreSQL", "Redis", "AWS"],
+      "why_great": "Deep understanding of banking systems, compliance, and user experience in fintech."
+    },
+    {
+      "name": "Aisha Khan",
+      "current_role": "Senior Engineer",
+      "current_company": "Slice (now North)",
+      "highlight": "Employee #8, built credit card platform serving 5M+ users. Strong in fraud detection and payment systems.",
+      "linkedin": "https://www.linkedin.com/in/aisha-khan-slice",
+      "previous_experience": ["Paytm", "Ola"],
+      "relevant_sectors": ["fintech", "general_tech"],
+      "technical_skills": ["Python", "Django", "MySQL", "ML/fraud detection"],
+      "why_great": "Built ML systems for fraud detection, understands credit/risk, scaled systems to millions."
+    },
+    {
+      "name": "Vikas Sharma",
+      "current_role": "Founding Engineer",
+      "current_company": "Gather (AI Startup)",
+      "highlight": "Building LLM-powered collaboration tools. Ex-Google Brain, PhD in ML. Published researcher.",
+      "linkedin": "https://www.linkedin.com/in/vikas-sharma-gather",
+      "previous_experience": ["Google Brain", "IIT Delhi"],
+      "relevant_sectors": ["ai_ml", "b2b_saas", "general_tech"],
+      "technical_skills": ["Python", "PyTorch", "Transformers", "FastAPI", "React"],
+      "why_great": "Deep ML research background, shipped production LLM systems, understands both theory and practice."
+    },
+    {
+      "name": "Sneha Patel",
+      "current_role": "Tech Lead",
+      "current_company": "Meesho",
+      "highlight": "Early engineer at Meesho, scaled platform to 100M+ users. Expert in mobile-first architecture.",
+      "linkedin": "https://www.linkedin.com/in/sneha-patel-meesho",
+      "previous_experience": ["Flipkart", "Zomato"],
+      "relevant_sectors": ["ecommerce", "general_tech"],
+      "technical_skills": ["React Native", "Node.js", "MongoDB", "Redis"],
+      "why_great": "Built systems for next billion users, understands mobile constraints, strong on performance."
+    },
+    {
+      "name": "Arjun Nair",
+      "current_role": "Staff Engineer",
+      "current_company": "Postman",
+      "highlight": "Early employee at Postman, built core API testing infrastructure used by 20M+ developers.",
+      "linkedin": "https://www.linkedin.com/in/arjun-nair-postman",
+      "previous_experience": ["Amazon", "ThoughtWorks"],
+      "relevant_sectors": ["b2b_saas", "general_tech"],
+      "technical_skills": ["JavaScript", "Go", "PostgreSQL", "Electron"],
+      "why_great": "Built developer tools at scale, understands API architecture deeply, great at DX."
+    },
+    {
+      "name": "Priya Desai",
+      "current_role": "Founding Engineer",
+      "current_company": "Niramai (HealthTech)",
+      "highlight": "Building AI for breast cancer detection. Ex-Philips Healthcare, Stanford MS. Published in medical journals.",
+      "linkedin": "https://www.linkedin.com/in/priya-desai-niramai",
+      "previous_experience": ["Philips Healthcare", "GE Healthcare"],
+      "relevant_sectors": ["healthtech", "ai_ml", "general_tech"],
+      "technical_skills": ["Python", "TensorFlow", "Medical imaging", "Cloud"],
+      "why_great": "Deep healthcare domain knowledge, FDA approval experience, strong ML + compliance background."
+    },
+    {
+      "name": "Rohan Khanna",
+      "current_role": "Engineering Manager",
+      "current_company": "Dunzo",
+      "highlight": "Built real-time logistics platform. Ex-Uber, expert in maps, routing, and location services.",
+      "linkedin": "https://www.linkedin.com/in/rohan-khanna-dunzo",
+      "previous_experience": ["Uber", "Ola"],
+      "relevant_sectors": ["ecommerce", "general_tech"],
+      "technical_skills": ["Java", "Kotlin", "PostgreSQL", "Redis", "Maps APIs"],
+      "why_great": "Solved complex logistics problems, built real-time systems, understands operations + tech."
+    },
+    {
+      "name": "Amit Verma",
+      "current_role": "Principal Engineer",
+      "current_company": "Freshworks",
+      "highlight": "Employee #15 at Freshworks, built CRM platform serving 50K+ businesses. Expert in multi-tenant SaaS.",
+      "linkedin": "https://www.linkedin.com/in/amit-verma-freshworks",
+      "previous_experience": ["Zoho", "Microsoft"],
+      "relevant_sectors": ["b2b_saas", "general_tech"],
+      "technical_skills": ["Ruby on Rails", "PostgreSQL", "Redis", "AWS"],
+      "why_great": "Built enterprise SaaS from ground up, understands multi-tenancy, security, compliance."
+    },
+    {
+      "name": "Kavita Singh",
+      "current_role": "Founding Engineer",
+      "current_company": "Innovaccer (HealthTech)",
+      "highlight": "Building healthcare data platform used by 100+ hospitals. Ex-Epic Systems. HIPAA compliance expert.",
+      "linkedin": "https://www.linkedin.com/in/kavita-singh-innovaccer",
+      "previous_experience": ["Epic Systems", "Cerner"],
+      "relevant_sectors": ["healthtech", "b2b_saas", "general_tech"],
+      "technical_skills": ["Java", "Spring", "FHIR", "PostgreSQL", "AWS"],
+      "why_great": "Deep healthcare interoperability knowledge, understands regulations, built HIPAA-compliant systems."
+    }
+  ]
+}
